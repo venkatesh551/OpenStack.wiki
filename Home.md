@@ -5,7 +5,7 @@ Welcome to the OpenStack wiki!
 1. Install VirtualBox  
 In CentOs:     
    _cd /etc/yum.repos.d_         
-   _wget  http://download.virtualbox.org/virtualbox/rpm/rhel/virtualbox.rep_          
+   _wget http://download.virtualbox.org/virtualbox/rpm/rhel/virtualbox.rep_          
    _yum install VirtualBox-4.3_     
 2. Download and install the extension pack as follows:   
   _cd /tmp_  
@@ -18,7 +18,7 @@ In CentOs:
  and place it under 'iso/' directory of virtualbox scripts directory
 5. If the Server where you run VirtualBox is not running GUI (e.g., X11), or if you want to work on over a remote desktop connection to server,   
 set the _headless=1_   in config.sh   
-If you want to change settings (number of OpenStack nodes, CPU, RAM, HDD), then change the values in "config.sh".
+If you want to change settings (number of OpenStack nodes, CPU, RAM, HDD), then change the values in "config.sh".  
  Run “./launch.sh” (or "./launch_4GB.sh", "./launch_8GB.sh" or "./launch_16GB.sh" according to your system resources)
 6. Login to Fuel Dashboard available at http://10.20.0.2:8000/ and create OpenStack environment(s)  
 
