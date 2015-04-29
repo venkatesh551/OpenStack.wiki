@@ -5,7 +5,7 @@ Welcome to the OpenStack wiki!
 1. Install VirtualBox  
 In CentOs:     
    _cd /etc/yum.repos.d_         
-   _wget http://download.virtualbox.org/virtualbox/rpm/rhel/virtualbox.rep_          
+   _wget http://download.virtualbox.org/virtualbox/rpm/rhel/virtualbox.repo_          
    _yum install VirtualBox-4.3_     
 2. Download and install the extension pack as follows:   
   _cd /tmp_  
