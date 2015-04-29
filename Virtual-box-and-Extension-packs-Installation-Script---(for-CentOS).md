@@ -9,6 +9,5 @@ echo "Virtual Box Extension packs Installation Started"
 cd /tmp   
 wget http://download.virtualbox.org/virtualbox/4.3.12/Oracle_VM_VirtualBox_Extension_Pack-4.3.12-93733.vbox-extpack  
 VBoxManage extpack install Oracle_VM_VirtualBox_Extension_Pack-4.3.12-93733.vbox-extpack   
-echo "Virtual Box Extension Packs Installed Successfully"
 
 ```
