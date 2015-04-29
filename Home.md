@@ -2,21 +2,14 @@ Welcome to the OpenStack wiki!
 
 ## Mirantis OpenStack Installation on VirtualBox
 
-1. Install VirtualBox  
-In CentOs:     
-   _cd /etc/yum.repos.d_         
-   _wget http://download.virtualbox.org/virtualbox/rpm/rhel/virtualbox.repo_          
-   _yum -y install VirtualBox-4.3_     
-2. Download and install the extension pack as follows:   
-  _cd /tmp_  
-  _wget http://download.virtualbox.org/virtualbox/4.3.12/Oracle_VM_VirtualBox_Extension_Pack-4.3.12-93733.vbox-extpack_    
- _sudo VBoxManage extpack install Oracle_VM_VirtualBox_Extension_Pack-4.3.12-93733.vbox-extpack_  
-3. Download VirtualBox Scripts and Extract it	
+1. Install VirtualBox  and Extension packs   
+   For CentOS [vbox_installation](https://github.com/venkatesh551/OpenStack/wiki/Virtual-box-and-Extension-packs-Installation-Script---(for-CentOS))
+2. Download VirtualBox Scripts and Extract it	
   _wget https://software.mirantis.com/load/6-0-vbox/_    
   _unzip vbox-scripts-6.0.zip_    
-4.  Download Mirantis OpenStack ISO image from  https://software.mirantis.com/openstack-download-form/
+3.  Download Mirantis OpenStack ISO image from  https://software.mirantis.com/openstack-download-form/
  and place it under 'iso/' directory of virtualbox scripts directory
-5. If the Server where you run VirtualBox is not running GUI (e.g., X11), or if you want to work on over a remote desktop connection to server,   
+4. If the Server where you run VirtualBox is not running GUI (e.g., X11), or if you want to work on over a remote desktop connection to server,   
 set the _headless=1_   in config.sh   
 If you want to change settings (number of OpenStack nodes, CPU, RAM, HDD), then change the values in "config.sh".  
  Run “./launch.sh” (or "./launch_4GB.sh", "./launch_8GB.sh" or "./launch_16GB.sh" according to your system resources)  
