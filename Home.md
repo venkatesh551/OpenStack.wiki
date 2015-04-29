@@ -6,7 +6,7 @@ Welcome to the OpenStack wiki!
 In CentOs:     
    _cd /etc/yum.repos.d_         
    _wget http://download.virtualbox.org/virtualbox/rpm/rhel/virtualbox.repo_          
-   _yum install VirtualBox-4.3_     
+   _yum -y install VirtualBox-4.3_     
 2. Download and install the extension pack as follows:   
   _cd /tmp_  
   _wget http://download.virtualbox.org/virtualbox/4.3.12/Oracle_VM_VirtualBox_Extension_Pack-4.3.12-93733.vbox-extpack_    
