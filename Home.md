@@ -11,9 +11,9 @@ Welcome to the OpenStack wiki!
  and place it under 'iso/' directory of virtualbox scripts directory
 4. If the Server where you run VirtualBox is not running GUI (e.g., X11), or if you want to work on over a remote desktop connection to server,   
 set the _headless=1_   in config.sh   
-If you want to change settings (number of OpenStack nodes, CPU, RAM, HDD), then change the values in "config.sh".  
+If you want to change settings (number of OpenStack nodes, CPU, RAM, HDD), then change the values in "config.sh". 
+Please find the sample script for Server having 130GB RAM and 32 Cores : [config.sh](https://github.com/venkatesh551/OpenStack/wiki/Sample-config.sh). It creates 12 Nodes.              
  Run “./launch.sh” (or "./launch_4GB.sh", "./launch_8GB.sh" or "./launch_16GB.sh" according to your system resources)  
-Please find the sample script for Server having 130GB RAM and 32 Cores : [sample config.sh](https://github.com/venkatesh551/OpenStack/wiki/Sample-config.sh)
 6. Login to Fuel Dashboard available at http://10.20.0.2:8000/ and create OpenStack environment(s)  
 
 ### Creating Multiple OpenStack Environments
