@@ -20,14 +20,15 @@ In CentOs:
 set the _headless=1_   in config.sh   
 If you want to change settings (number of OpenStack nodes, CPU, RAM, HDD), then change the values in "config.sh".  
  Run “./launch.sh” (or "./launch_4GB.sh", "./launch_8GB.sh" or "./launch_16GB.sh" according to your system resources)
+Please find the sample script for Server having 130GB RAM and 32 Cores 
 6. Login to Fuel Dashboard available at http://10.20.0.2:8000/ and create OpenStack environment(s)  
 
 ### Creating Multiple OpenStack Environments
 
-1. Create Environment 
+1. Click on the Add Environment Button 
 2. Add nodes and assign them roles 
 3. Make sure you use non-overlapping public IP and floating IP ranges between your environments and non-overlapping VLANs for other networks 
-4. Do network test 
+4. Do network test (click on test button)
 5. Push the button Deploy
 Now, OpenStack Environment has been created successfully.
 
