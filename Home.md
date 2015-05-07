@@ -29,7 +29,9 @@ Now, OpenStack Environment has been created successfully.
 
 If you want to enable Internet access on VMs that are provisioned by OpenStack, you must configure NAT on the host machine  
 Run the command:  
-_sudo iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE_
+```bash
+sudo iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE
+```
 
 ### Connectivity to the VM Instances from Client’s
 
@@ -38,6 +40,8 @@ To access VMs managed by OpenStack, you must provide IP addresses from the Float
 To allow the connectivity to the VM, we need to configure security groups. This can be done in Horizon or from the OpenStack Controller.
 Run the following commands from the OpenStack controller Node to allow ICMP and SSH traffic to pass on to the VM   
 
-_source /root/openrc_      
-_nova secgroup-add-rule default icmp -1 -1 0.0.0.0/0_     
-_nova secgroup-add-rule default tcp 22 22 0.0.0.0/0_ 
+```bash
+source /root/openrc     
+nova secgroup-add-rule default icmp -1 -1 0.0.0.0/0   
+nova secgroup-add-rule default tcp 22 22 0.0.0.0/0
+```
