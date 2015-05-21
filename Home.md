@@ -4,9 +4,12 @@ Welcome to the OpenStack wiki!
 
 1. Install VirtualBox  and Extension packs   
    For CentOS [vbox_installation](https://github.com/venkatesh551/OpenStack/wiki/Virtual-box-and-Extension-packs-Installation-Script---(for-CentOS))
-2. Download VirtualBox Scripts and Extract it	
-  _wget https://software.mirantis.com/load/6-0-vbox/_    
-  _unzip vbox-scripts-6.0.zip_    
+2. Download VirtualBox Scripts and Extract it
+
+  ```bash
+  wget https://software.mirantis.com/load/6-0-vbox/   
+  unzip vbox-scripts-6.0.zip
+  ```  
 3.  Download Mirantis OpenStack ISO image from  https://software.mirantis.com/openstack-download-form/
  and place it under 'iso/' directory of virtualbox scripts directory
 4. If the Server where you run VirtualBox is not running GUI (e.g., X11), or if you want to work on over a remote desktop connection to server,   
