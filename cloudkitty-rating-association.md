@@ -1,5 +1,3 @@
-How to write mona plugins
-
 1. Install cloudkitty.
 Refer [cloudkitty installation](http://cloudkitty.readthedocs.org/en/latest/installation.html)  
 Now, ``cloudkitty-api``, ``cloudkitty-processor`` services are running.
