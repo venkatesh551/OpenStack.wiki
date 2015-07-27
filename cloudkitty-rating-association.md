@@ -38,32 +38,5 @@ Network:
  cloudkitty hashmap-service-create -n network.bw.out
  cloudkitty hasmap-mapping-create -t flat -s SERVICE_ID -c  0.67
 ```
-5.	Add a new section in  ``validators_plugins.ini`` if required, usually here nothing needs to be added
 
-    ```bash
-vi validators_plugins.ini
-```
-6.	Move to mona plugins actions directory, add new python files as actions
 
-     ```bash
-cd /opt/ampli/apps/mona-plugins/plugins/actions
-vi  test_event.py 
-# e.g :
-def run(*args, **kwargs):
-         # write your code
-         return something
-```
-7.	Move to checkers plugins location, add  new python files as checkers plugin
-
-     ```bash
-cd  ../checker
-vi test_status.py
-def run(*args, **kwargs):
-           return someval  # return value is compared in the rule
-```
-8.	Now restart the mona service  
-
-    ```bash
-service mona restart
-```
-9. Check the log file ``/opt/ampli/var/log/mona/mona.log`` for added plugin entries.
