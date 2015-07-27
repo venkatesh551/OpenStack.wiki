@@ -14,7 +14,17 @@ Now, ``cloudkitty-api``, ``cloudkitty-processor`` services are running.
     ``cloudkitty module-list``
 4. Enable hashmap rating module, if not enabled, by default it is disabled.  
     ``cloudkitty module-enable -n hashmap``
-5. Now associate rating to  different resources.  
+5. Change the output report format in the configuration file in the output section
+ 
+  ```bash
+vi /etc/cloudkitty/cloudkitty.conf
+# goto output section, now change the pipeline value to either csv or osrf
+pipeline = csv
+# if json format is required 
+pipeline = osrf
+```
+6. Now associate rating to  different resources.  
+Note: All the real values are price association for the resource
  * Instances:
  ```bash
    cloudkitty hashmap-service-create -n compute 
@@ -32,12 +42,24 @@ Now, ``cloudkitty-api``, ``cloudkitty-processor`` services are running.
   * Network:
 
   ```bash
+ # in bandwidth 
  cloudkitty hashmap-service-create -n network.bw.in
  cloudkitty hasmap-mapping-create -t flat -s SERVICE_ID -c  0.98
 ```
  ```bash
+ # out bandwidth
  cloudkitty hashmap-service-create -n network.bw.out
  cloudkitty hasmap-mapping-create -t flat -s SERVICE_ID -c  0.67
 ```
-
-
+ ```bash
+ # Floating ip
+ cloudkitty hashmap-service-create -n network.floating
+ cloudkitty hasmap-mapping-create -t flat -s SERVICE_ID -c  0.57
+```
+  * Image
+ ```bash
+ cloudkitty hashmap-service-create -n image
+ cloudkitty hasmap-mapping-create -t flat -s SERVICE_ID -c  5.2
+```
+6. Now, generate the report using the following command.  
+``cloudkitty-writer generate -t TENANT-ID ``
